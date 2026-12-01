@@ -3,15 +3,15 @@ document.addEventListener("DOMContentLoaded", () => {
     const models = [
         {
             name: "1 BR 300sqft",
-            price: 16900
+            price: 24700
         },
         {
             name: "2 BR 600sqft",
-            price: 31700
+            price: 41600
         },
         {
             name: "3 BR 900sqft",
-            price: 48700
+            price: 57200
         }
     ];
 

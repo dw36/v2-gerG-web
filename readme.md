@@ -44,21 +44,21 @@
 
 ### 1 BR 300sqft
 
-$24,900
+$37,500
 
 ### 2 BR 600sqft
 
-$41,225
+$67,200
 
 ### 3 BR 900sqft
 
-$59,995
+$95,600
 
 ---
 
 ## Shipping Promotion
 
-Until Sep 30
+Contact Us for Promotion Discount
 
 ---
 

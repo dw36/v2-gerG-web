@@ -52,8 +52,9 @@ data-bs-target="#navbarNav">
 
 <div class="text-center">
 
-<span class="badge bg-success fs-6 px-3 py-2 mb-3">
-
+<span class="badge bg-success fs-6 px-3 py-2 mb-3 d-none">
+<!-- Added 'd-none' below to temporarily hide the green tag 
+ to show it by removing the " d-none" in the span syntax-->
 🚚 Shipping Promotion Until Sep 30
 
 </span>
@@ -81,14 +82,14 @@ Uncheck what you don't need to build your perfect plan.
 class="form-check-input model-option mb-3"
 type="radio"
 name="model"
-value="16900"
+value="24700"
 data-name="1 BR 300sqft">
 
 <h3>1 BR 300sqft</h3>
 
 <h2 class="text-success">
 
-$24,900
+$37,500
 
 </h2>
 
@@ -110,20 +111,20 @@ Perfect for buyers who want to customize everything.
 class="form-check-input model-option mb-3"
 type="radio"
 name="model"
-value="31700"
+value="41600"
 data-name="2 BR 600sqft">
 
 <h3>2 BR 600sqft</h3>
 
 <h2 class="text-success">
 
-$41,225
+$67,200
 
 </h2>
 
 <p>
 
-Two Bedrooms All Furnished
+Two Bedrooms all inclusive
 
 </p>
 
@@ -139,20 +140,20 @@ Two Bedrooms All Furnished
 class="form-check-input model-option mb-3"
 type="radio"
 name="model"
-value="48700"
+value="57200"
 data-name="3 BR 900sqft">
 
 <h3>3 BR 900sqft</h3>
 
 <h2 class="text-success">
 
-$59,995
+$95,600
 
 </h2>
 
 <p>
 
-Three Bedrooms All Furnished
+Three Bedrooms all inclusive
 
 </p>
 
@@ -354,19 +355,19 @@ Premium Home Solutions
 
 <p>
 
-1 BR 300sqft — <strong>$24,900</strong>
+1 BR 300sqft — <strong>$37,500</strong>
 
 </p>
 
 <p>
 
-2 BR 600sqft — <strong>$41,225</strong>
+2 BR 600sqft — <strong>$67,200</strong>
 
 </p>
 
 <p>
 
-3 BR 900sqft — <strong>$59,995</strong>
+3 BR 900sqft — <strong>$95,600</strong>
 
 </p>
 
@@ -386,7 +387,7 @@ Premium Home Solutions
 
 </footer>
 
-<script src="js/build.js?v=build-1.0.7210123"></script>
+<script src="js/build.js?v=ver.1.08270033"></script>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
@@ -448,21 +449,22 @@ data-bs-target="#navbarNav">
 
 <div class="col-lg-6">
 
-<span class="badge bg-success fs-6 px-3 py-2 mb-3">
-
+<span class="badge bg-success fs-6 px-3 py-2 mb-3 d-none">
+<!-- Added 'd-none' below to temporarily hide the green tag 
+ to show it by removing the " d-none" in the span syntax-->
 🚚 Shipping Promotion Until Sep 30
 
 </span>
 
 <h1 class="display-3 fw-bold">
 
-Move In Ready
+Quality & Durability
 
 </h1>
 
 <p class="lead mt-4">
 
-Multiple Home Sizes
+Custom-crafted homes in multiple sizes
 
 </p>
 
@@ -495,19 +497,19 @@ class="img-fluid rounded shadow">
 <div class="container">
 
 <h2>
-1 BR 300sqft — <strong>$24,900 Plus shipping</strong>
+1 BR 300sqft — <strong>$36,700</strong>
 </h2>
 <h2>
-2 BR 600sqft — <strong>$41,225 Plus shipping</strong>
+2 BR 600sqft — <strong>$67,200 </strong>
 </h2>
 <h2>
-3 BR 900sqft — <strong>$59,995 Plus shipping</strong>
+3 BR 900sqft — <strong>$95,600 </strong>
 </h2>
 Until Sep 30
 </h2>
 
 <p class="mb-0">
-Limited-time offer. Contact us today.
+Contact Us for Promotion Discount
 </p>
 </div>
 
@@ -519,7 +521,7 @@ Limited-time offer. Contact us today.
 <div class="text-center mb-5">
 
 <h2 class="display-5 fw-bold">
-Multiple Home Sizes
+Custom-crafted homes in multiple sizes
 </h2>
 
 <p class="lead">
@@ -546,10 +548,10 @@ class="card-img-top">
     1 BR 300sqft</h3>
 
 <h2 class="text-success">
-    $24,900 + Shipping $12,800</h2>
+    $37,500 </h2>
 
 <p> 
-    AirBnB Suite All Furnished (Free Online Booking Support)</p>
+    AirBnB Suite All Inclusive (Free Online Booking Support)</p>
 
 <a href="build.html" class="btn btn-outline-success"> 
     Customize </a>
@@ -572,10 +574,10 @@ class="card-img-top">
     2 BR 600sqft</h3>
 
 <h2 class="text-success">
-    $41,225 + Shipping $25,600 </h2>
+    $67,200  </h2>
 
 <p>
-    Two Bedrooms All Furnished </p>
+    Two Bedrooms all inclusive </p>
 
 <a
 href="build.html"
@@ -595,10 +597,10 @@ class="card-img-top">
 <h3>
     3 BR 900sqft</h3>
 <h2 class="text-success">
-$59,995 + Shipping $38,400</h2>
+$95,600 </h2>
 
 <p>
-Three Bedrooms All Furnished
+Three Bedrooms all inclusive
 </p>
 
 <a
@@ -616,7 +618,7 @@ Customize </a>
 <section class="bg-light py-5">
 <div class="container text-center">
 <h2>
-All Furnished </h2>
+All Inclusive </h2>
 
 <p>
 Furniture • Appliances • Fixtures • Decor
@@ -653,14 +655,14 @@ Premium Home Solutions
 
 <div class="col-lg-6 text-lg-end">
 <p>
-1 BR 300sqft — <strong>$24,900+shipping</strong>
+1 BR 300sqft — <strong>$37,500+shipping</strong>
 </p>
 <p>
-2 BR 600sqft — <strong>$41,225+shipping</strong>
+2 BR 600sqft — <strong>$67,200+shipping</strong>
 </p>
 
 <p>
-3 BR 900sqft — <strong>$59,995+shipping</strong>
+3 BR 900sqft — <strong>$95,600+shipping</strong>
 </p>
 
 <p>
@@ -683,7 +685,7 @@ For more size options please contact us
 </footer>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-<script src="js/index.js?v=1.0.7240126"></script>
+<script src="js/index.js?v=ver.1.08270033"></script>
 </body>
 
 </html>
@@ -1680,15 +1682,15 @@ document.addEventListener("DOMContentLoaded", () => {
     const models = [
         {
             name: "1 BR 300sqft",
-            price: 16900
+            price: 24700
         },
         {
             name: "2 BR 600sqft",
-            price: 31700
+            price: 41600
         },
         {
             name: "3 BR 900sqft",
-            price: 48700
+            price: 57200
         }
     ];
 
@@ -2196,7 +2198,7 @@ class="btn btn-outline-light mt-3">
 
 </footer>
 
-<script src="js/quote.js?v=quotHTML1.0.3"></script>
+<script src="js/quote.js?v=ver.1.08270033"></script>
 
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
@@ -2251,21 +2253,21 @@ class="btn btn-outline-light mt-3">
 
 ### 1 BR 300sqft
 
-$24,900
+$37,500
 
 ### 2 BR 600sqft
 
-$41,225
+$67,200
 
 ### 3 BR 900sqft
 
-$59,995
+$95,600
 
 ---
 
 ## Shipping Promotion
 
-Until Sep 30
+Contact Us for Promotion Discount
 
 ---
 
@@ -2631,7 +2633,7 @@ exports.handler = async (event, context) => {
     {
       "id": 1,
       "name": "1 BR 300sqft",
-      "price": 16900,
+      "price": 24700,
       "description": "Perfect for customers wanting an affordable modern cottage.",
       "includes": [
         { "name": "Water Heater", "price": 750 },
@@ -2668,8 +2670,8 @@ exports.handler = async (event, context) => {
     {
       "id": 2,
       "name": "2 BR 600sqft",
-      "price": 31700,
-      "description": "Our most popular package with additional built-in features.",
+      "price": 41600,
+      "description": "The popular package with additional built-in features.",
       "includes": [
        { "name": "Water Heater", "price": 750 },
         { "name": "AC (Living Room) 18k BTU", "price": 1950 },
@@ -2713,8 +2715,8 @@ exports.handler = async (event, context) => {
     {
       "id": 3,
       "name": "3 BR 900sqft",
-      "price": 48700,
-      "description": "Move-in ready with premium finishes.",
+      "price": 57200,
+      "description": "Built for Quality & Durability",
       "includes": [
         { "name": "Water Heater", "price": 750 },
         { "name": "AC (Living Room) 18k BTU", "price": 1950 },
