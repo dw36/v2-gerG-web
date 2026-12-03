@@ -50,7 +50,7 @@
     {
       "id": 2,
       "name": "2 BR 600sqft",
-      "price": 41300,
+      "price": 49300,
       "description": "The popular package with additional built-in features.",
       "includes": [
        { "name": "Water Heater", "price": 750 },
@@ -97,7 +97,7 @@
     {
       "id": 3,
       "name": "3 BR 900sqft",
-      "price": 57200,
+      "price": 68500,
       "description": "Built for Quality & Durability",
       "includes": [
         { "name": "Water Heater", "price": 750 },

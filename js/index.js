@@ -7,11 +7,11 @@ document.addEventListener("DOMContentLoaded", () => {
         },
         {
             name: "2 BR 600sqft",
-            price: 41300
+            price: 49300
         },
         {
             name: "3 BR 900sqft",
-            price: 57200
+            price: 68500
         }
     ];
 

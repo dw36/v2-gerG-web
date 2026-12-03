@@ -111,14 +111,14 @@ Perfect for buyers who want to customize everything.
 class="form-check-input model-option mb-3"
 type="radio"
 name="model"
-value="41300"
+value="49300"
 data-name="2 BR 600sqft">
 
 <h3>2 BR 600sqft</h3>
 
 <h2 class="text-success">
 
-$66,900
+$74,900
 
 </h2>
 
@@ -140,14 +140,14 @@ Two Bedrooms all inclusive
 class="form-check-input model-option mb-3"
 type="radio"
 name="model"
-value="57200"
+value="68500"
 data-name="3 BR 900sqft">
 
 <h3>3 BR 900sqft</h3>
 
 <h2 class="text-success">
 
-$95,600
+$106,900
 
 </h2>
 
@@ -361,13 +361,13 @@ Premium Home Solutions
 
 <p>
 
-2 BR 600sqft — <strong>$66,900</strong>
+2 BR 600sqft — <strong>$74,900</strong>
 
 </p>
 
 <p>
 
-3 BR 900sqft — <strong>$95,600</strong>
+3 BR 900sqft — <strong>$106,900</strong>
 
 </p>
 
@@ -500,10 +500,10 @@ class="img-fluid rounded shadow">
 1 BR 300sqft — <strong>$36,700</strong>
 </h2>
 <h2>
-2 BR 600sqft — <strong>$66,900 </strong>
+2 BR 600sqft — <strong>$74,900 </strong>
 </h2>
 <h2>
-3 BR 900sqft — <strong>$95,600 </strong>
+3 BR 900sqft — <strong>$106,900 </strong>
 </h2>
 Until Sep 30
 </h2>
@@ -574,7 +574,7 @@ class="card-img-top">
     2 BR 600sqft</h3>
 
 <h2 class="text-success">
-    $66,900  </h2>
+    $74,900  </h2>
 
 <p>
     Two Bedrooms all inclusive </p>
@@ -597,7 +597,7 @@ class="card-img-top">
 <h3>
     3 BR 900sqft</h3>
 <h2 class="text-success">
-$95,600 </h2>
+$106,900 </h2>
 
 <p>
 Three Bedrooms all inclusive
@@ -658,11 +658,11 @@ Premium Home Solutions
 1 BR 300sqft — <strong>$37,500</strong>
 </p>
 <p>
-2 BR 600sqft — <strong>$66,900</strong>
+2 BR 600sqft — <strong>$74,900</strong>
 </p>
 
 <p>
-3 BR 900sqft — <strong>$95,600</strong>
+3 BR 900sqft — <strong>$106,900</strong>
 </p>
 
 <p>
@@ -1686,11 +1686,11 @@ document.addEventListener("DOMContentLoaded", () => {
         },
         {
             name: "2 BR 600sqft",
-            price: 41300
+            price: 49300
         },
         {
             name: "3 BR 900sqft",
-            price: 57200
+            price: 68500
         }
     ];
 
@@ -2257,11 +2257,11 @@ $37,500
 
 ### 2 BR 600sqft
 
-$66,900
+$74,900
 
 ### 3 BR 900sqft
 
-$95,600
+$106,900
 
 ---
 
@@ -2670,7 +2670,7 @@ exports.handler = async (event, context) => {
     {
       "id": 2,
       "name": "2 BR 600sqft",
-      "price": 41300,
+      "price": 49300,
       "description": "The popular package with additional built-in features.",
       "includes": [
        { "name": "Water Heater", "price": 750 },
@@ -2715,7 +2715,7 @@ exports.handler = async (event, context) => {
     {
       "id": 3,
       "name": "3 BR 900sqft",
-      "price": 57200,
+      "price": 68500,
       "description": "Built for Quality & Durability",
       "includes": [
         { "name": "Water Heater", "price": 750 },
